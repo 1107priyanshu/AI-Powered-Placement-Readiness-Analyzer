@@ -1,0 +1,2343 @@
+{
+  "source": "curated_plus_dataset_b",
+  "note": "Seeded from Dataset B clean_skills_json (empty lists excluded). Not a human-annotated benchmark.",
+  "skills": [
+    {
+      "name": "python",
+      "display_name": "Python",
+      "category": "programming",
+      "aliases": [
+        "py",
+        "python3",
+        "python 3"
+      ],
+      "dataset_b_count": 3922
+    },
+    {
+      "name": "java",
+      "display_name": "Java",
+      "category": "programming",
+      "aliases": [
+        "core java",
+        "java 8",
+        "java 17"
+      ],
+      "dataset_b_count": 1756
+    },
+    {
+      "name": "javascript",
+      "display_name": "JavaScript",
+      "category": "programming",
+      "aliases": [
+        "js",
+        "ecmascript",
+        "es6"
+      ],
+      "dataset_b_count": 518
+    },
+    {
+      "name": "typescript",
+      "display_name": "TypeScript",
+      "category": "programming",
+      "aliases": [
+        "ts"
+      ],
+      "dataset_b_count": 0
+    },
+    {
+      "name": "c++",
+      "display_name": "C++",
+      "category": "programming",
+      "aliases": [
+        "cpp"
+      ],
+      "dataset_b_count": 1096
+    },
+    {
+      "name": "c#",
+      "display_name": "C#",
+      "category": "programming",
+      "aliases": [
+        "csharp",
+        "c sharp"
+      ],
+      "dataset_b_count": 372
+    },
+    {
+      "name": "go",
+      "display_name": "Go",
+      "category": "programming",
+      "aliases": [
+        "golang"
+      ],
+      "dataset_b_count": 0
+    },
+    {
+      "name": "rust",
+      "display_name": "Rust",
+      "category": "programming",
+      "aliases": [],
+      "dataset_b_count": 0
+    },
+    {
+      "name": "sql",
+      "display_name": "SQL",
+      "category": "databases",
+      "aliases": [
+        "structured query language",
+        "tsql",
+        "pl/sql"
+      ],
+      "dataset_b_count": 2155
+    },
+    {
+      "name": "postgresql",
+      "display_name": "PostgreSQL",
+      "category": "databases",
+      "aliases": [
+        "postgres",
+        "psql",
+        "pgvector"
+      ],
+      "dataset_b_count": 170
+    },
+    {
+      "name": "mysql",
+      "display_name": "MySQL",
+      "category": "databases",
+      "aliases": [],
+      "dataset_b_count": 616
+    },
+    {
+      "name": "mongodb",
+      "display_name": "MongoDB",
+      "category": "databases",
+      "aliases": [
+        "mongo"
+      ],
+      "dataset_b_count": 605
+    },
+    {
+      "name": "redis",
+      "display_name": "Redis",
+      "category": "databases",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "react",
+      "display_name": "React",
+      "category": "frontend",
+      "aliases": [
+        "reactjs",
+        "react.js"
+      ],
+      "dataset_b_count": 391
+    },
+    {
+      "name": "next.js",
+      "display_name": "Next.js",
+      "category": "frontend",
+      "aliases": [
+        "nextjs"
+      ],
+      "dataset_b_count": 0
+    },
+    {
+      "name": "angular",
+      "display_name": "Angular",
+      "category": "frontend",
+      "aliases": [
+        "angularjs"
+      ],
+      "dataset_b_count": 56
+    },
+    {
+      "name": "vue.js",
+      "display_name": "Vue.js",
+      "category": "frontend",
+      "aliases": [
+        "vuejs",
+        "vue"
+      ],
+      "dataset_b_count": 0
+    },
+    {
+      "name": "html",
+      "display_name": "HTML",
+      "category": "frontend",
+      "aliases": [
+        "html5"
+      ],
+      "dataset_b_count": 600
+    },
+    {
+      "name": "css",
+      "display_name": "CSS",
+      "category": "frontend",
+      "aliases": [
+        "css3"
+      ],
+      "dataset_b_count": 374
+    },
+    {
+      "name": "tailwind css",
+      "display_name": "Tailwind CSS",
+      "category": "frontend",
+      "aliases": [
+        "tailwindcss",
+        "tailwind"
+      ],
+      "dataset_b_count": 0
+    },
+    {
+      "name": "node.js",
+      "display_name": "Node.js",
+      "category": "backend",
+      "aliases": [
+        "nodejs",
+        "node"
+      ],
+      "dataset_b_count": 112
+    },
+    {
+      "name": "express",
+      "display_name": "Express.js",
+      "category": "backend",
+      "aliases": [
+        "expressjs",
+        "express.js"
+      ],
+      "dataset_b_count": 112
+    },
+    {
+      "name": "fastapi",
+      "display_name": "FastAPI",
+      "category": "backend",
+      "aliases": [],
+      "dataset_b_count": 0
+    },
+    {
+      "name": "django",
+      "display_name": "Django",
+      "category": "backend",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "flask",
+      "display_name": "Flask",
+      "category": "backend",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "spring boot",
+      "display_name": "Spring Boot",
+      "category": "backend",
+      "aliases": [
+        "spring",
+        "spring mvc"
+      ],
+      "dataset_b_count": 32
+    },
+    {
+      "name": "rest api",
+      "display_name": "REST API",
+      "category": "backend",
+      "aliases": [
+        "restful",
+        "restful api",
+        "rest apis",
+        "web api"
+      ],
+      "dataset_b_count": 120
+    },
+    {
+      "name": "graphql",
+      "display_name": "GraphQL",
+      "category": "backend",
+      "aliases": [],
+      "dataset_b_count": 58
+    },
+    {
+      "name": "microservices",
+      "display_name": "Microservices",
+      "category": "architecture",
+      "aliases": [
+        "microservice architecture"
+      ],
+      "dataset_b_count": 2
+    },
+    {
+      "name": "system design",
+      "display_name": "System Design",
+      "category": "architecture",
+      "aliases": [
+        "distributed systems",
+        "scalable systems"
+      ],
+      "dataset_b_count": 34
+    },
+    {
+      "name": "data structures and algorithms",
+      "display_name": "Data Structures & Algorithms",
+      "category": "cs_fundamentals",
+      "aliases": [
+        "dsa",
+        "data structures",
+        "algorithms"
+      ],
+      "dataset_b_count": 618
+    },
+    {
+      "name": "object oriented programming",
+      "display_name": "Object-Oriented Programming",
+      "category": "cs_fundamentals",
+      "aliases": [
+        "oop",
+        "oops",
+        "object-oriented programming"
+      ],
+      "dataset_b_count": 226
+    },
+    {
+      "name": "docker",
+      "display_name": "Docker",
+      "category": "devops",
+      "aliases": [
+        "containerization",
+        "containers"
+      ],
+      "dataset_b_count": 172
+    },
+    {
+      "name": "kubernetes",
+      "display_name": "Kubernetes",
+      "category": "devops",
+      "aliases": [
+        "k8s"
+      ],
+      "dataset_b_count": 114
+    },
+    {
+      "name": "aws",
+      "display_name": "AWS",
+      "category": "cloud",
+      "aliases": [
+        "amazon web services",
+        "ec2",
+        "s3",
+        "lambda"
+      ],
+      "dataset_b_count": 400
+    },
+    {
+      "name": "azure",
+      "display_name": "Microsoft Azure",
+      "category": "cloud",
+      "aliases": [
+        "microsoft azure"
+      ],
+      "dataset_b_count": 557
+    },
+    {
+      "name": "gcp",
+      "display_name": "Google Cloud Platform",
+      "category": "cloud",
+      "aliases": [
+        "google cloud"
+      ],
+      "dataset_b_count": 28
+    },
+    {
+      "name": "ci/cd",
+      "display_name": "CI/CD",
+      "category": "devops",
+      "aliases": [
+        "github actions",
+        "jenkins",
+        "gitlab ci"
+      ],
+      "dataset_b_count": 116
+    },
+    {
+      "name": "git",
+      "display_name": "Git",
+      "category": "tools",
+      "aliases": [
+        "github",
+        "gitlab",
+        "version control"
+      ],
+      "dataset_b_count": 424
+    },
+    {
+      "name": "linux",
+      "display_name": "Linux",
+      "category": "tools",
+      "aliases": [
+        "unix",
+        "bash",
+        "shell scripting"
+      ],
+      "dataset_b_count": 1039
+    },
+    {
+      "name": "machine learning",
+      "display_name": "Machine Learning",
+      "category": "ml_ai",
+      "aliases": [
+        "ml"
+      ],
+      "dataset_b_count": 3710
+    },
+    {
+      "name": "deep learning",
+      "display_name": "Deep Learning",
+      "category": "ml_ai",
+      "aliases": [
+        "dl",
+        "neural networks"
+      ],
+      "dataset_b_count": 1960
+    },
+    {
+      "name": "natural language processing",
+      "display_name": "NLP",
+      "category": "ml_ai",
+      "aliases": [
+        "nlp"
+      ],
+      "dataset_b_count": 1652
+    },
+    {
+      "name": "computer vision",
+      "display_name": "Computer Vision",
+      "category": "ml_ai",
+      "aliases": [
+        "opencv",
+        "cv"
+      ],
+      "dataset_b_count": 814
+    },
+    {
+      "name": "scikit-learn",
+      "display_name": "Scikit-learn",
+      "category": "ml_ai",
+      "aliases": [
+        "sklearn",
+        "scikit learn"
+      ],
+      "dataset_b_count": 504
+    },
+    {
+      "name": "pandas",
+      "display_name": "Pandas",
+      "category": "data",
+      "aliases": [],
+      "dataset_b_count": 476
+    },
+    {
+      "name": "numpy",
+      "display_name": "NumPy",
+      "category": "data",
+      "aliases": [],
+      "dataset_b_count": 588
+    },
+    {
+      "name": "tensorflow",
+      "display_name": "TensorFlow",
+      "category": "ml_ai",
+      "aliases": [
+        "tf"
+      ],
+      "dataset_b_count": 848
+    },
+    {
+      "name": "pytorch",
+      "display_name": "PyTorch",
+      "category": "ml_ai",
+      "aliases": [
+        "torch"
+      ],
+      "dataset_b_count": 659
+    },
+    {
+      "name": "power bi",
+      "display_name": "Power BI",
+      "category": "analytics",
+      "aliases": [
+        "powerbi"
+      ],
+      "dataset_b_count": 1012
+    },
+    {
+      "name": "tableau",
+      "display_name": "Tableau",
+      "category": "analytics",
+      "aliases": [],
+      "dataset_b_count": 856
+    },
+    {
+      "name": "excel",
+      "display_name": "Excel",
+      "category": "analytics",
+      "aliases": [
+        "microsoft excel",
+        "ms excel"
+      ],
+      "dataset_b_count": 2234
+    },
+    {
+      "name": "statistics",
+      "display_name": "Statistics",
+      "category": "data",
+      "aliases": [
+        "statistical analysis",
+        "probability"
+      ],
+      "dataset_b_count": 798
+    },
+    {
+      "name": "data analysis",
+      "display_name": "Data Analysis",
+      "category": "analytics",
+      "aliases": [
+        "data analytics",
+        "exploratory data analysis",
+        "eda"
+      ],
+      "dataset_b_count": 3552
+    },
+    {
+      "name": "testing",
+      "display_name": "Software Testing",
+      "category": "quality",
+      "aliases": [
+        "unit testing",
+        "pytest",
+        "jest",
+        "automated testing"
+      ],
+      "dataset_b_count": 426
+    },
+    {
+      "name": "agile",
+      "display_name": "Agile / Scrum",
+      "category": "methodology",
+      "aliases": [
+        "scrum",
+        "kanban"
+      ],
+      "dataset_b_count": 364
+    },
+    {
+      "name": "communication",
+      "display_name": "Communication",
+      "category": "soft_skills",
+      "aliases": [
+        "technical communication",
+        "stakeholder management"
+      ],
+      "dataset_b_count": 58
+    },
+    {
+      "name": "problem solving",
+      "display_name": "Problem Solving",
+      "category": "soft_skills",
+      "aliases": [
+        "analytical thinking",
+        "critical thinking"
+      ],
+      "dataset_b_count": 506
+    },
+    {
+      "name": "project management",
+      "display_name": "Project Management",
+      "category": "business",
+      "aliases": [],
+      "dataset_b_count": 1532
+    },
+    {
+      "name": "financial analysis",
+      "display_name": "Financial Analysis",
+      "category": "finance",
+      "aliases": [
+        "financial modeling",
+        "valuation"
+      ],
+      "dataset_b_count": 742
+    },
+    {
+      "name": "accounting",
+      "display_name": "Accounting",
+      "category": "finance",
+      "aliases": [
+        "gaap",
+        "bookkeeping"
+      ],
+      "dataset_b_count": 1366
+    },
+    {
+      "name": "crm",
+      "display_name": "CRM",
+      "category": "business",
+      "aliases": [
+        "salesforce",
+        "hubspot"
+      ],
+      "dataset_b_count": 328
+    },
+    {
+      "name": "sales",
+      "display_name": "Sales",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 1508
+    },
+    {
+      "name": "autocad",
+      "display_name": "Autocad",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 1434
+    },
+    {
+      "name": "adaptability",
+      "display_name": "Adaptability",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 1232
+    },
+    {
+      "name": "data science",
+      "display_name": "Data Science",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 1094
+    },
+    {
+      "name": "marketing",
+      "display_name": "Marketing",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 1019
+    },
+    {
+      "name": "artificial intelligence",
+      "display_name": "Artificial Intelligence",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 986
+    },
+    {
+      "name": "software development",
+      "display_name": "Software Development",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 909
+    },
+    {
+      "name": "data mining",
+      "display_name": "Data Mining",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 828
+    },
+    {
+      "name": "processes",
+      "display_name": "Processes",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 812
+    },
+    {
+      "name": "business analysis",
+      "display_name": "Business Analysis",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 790
+    },
+    {
+      "name": "ms office",
+      "display_name": "Ms Office",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 773
+    },
+    {
+      "name": "budget",
+      "display_name": "Budget",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 756
+    },
+    {
+      "name": "clients",
+      "display_name": "Clients",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 756
+    },
+    {
+      "name": "quality",
+      "display_name": "Quality",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 756
+    },
+    {
+      "name": "human resource management",
+      "display_name": "Human Resource Management",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 733
+    },
+    {
+      "name": "powerpoint",
+      "display_name": "Powerpoint",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 728
+    },
+    {
+      "name": "inventory",
+      "display_name": "Inventory",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 728
+    },
+    {
+      "name": "troubleshooting",
+      "display_name": "Troubleshooting",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 710
+    },
+    {
+      "name": "sap",
+      "display_name": "Sap",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 704
+    },
+    {
+      "name": "financial",
+      "display_name": "Financial",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 700
+    },
+    {
+      "name": "contracts",
+      "display_name": "Contracts",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 700
+    },
+    {
+      "name": "access",
+      "display_name": "Access",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 674
+    },
+    {
+      "name": "word",
+      "display_name": "Word",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 666
+    },
+    {
+      "name": "data visualization",
+      "display_name": "Data Visualization",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 662
+    },
+    {
+      "name": "outlook",
+      "display_name": "Outlook",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 658
+    },
+    {
+      "name": "database management",
+      "display_name": "Database Management",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 648
+    },
+    {
+      "name": "financial statements",
+      "display_name": "Financial Statements",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 648
+    },
+    {
+      "name": "budgeting",
+      "display_name": "Budgeting",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 646
+    },
+    {
+      "name": "policies",
+      "display_name": "Policies",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 644
+    },
+    {
+      "name": "client",
+      "display_name": "Client",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 644
+    },
+    {
+      "name": "mechanical",
+      "display_name": "Mechanical",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 633
+    },
+    {
+      "name": "quickbooks",
+      "display_name": "Quickbooks",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 628
+    },
+    {
+      "name": "banking",
+      "display_name": "Banking",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 610
+    },
+    {
+      "name": "microsoft office suite",
+      "display_name": "Microsoft Office Suite",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 602
+    },
+    {
+      "name": "relationship building",
+      "display_name": "Relationship Building",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 590
+    },
+    {
+      "name": "materials",
+      "display_name": "Materials",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 588
+    },
+    {
+      "name": "scheduling",
+      "display_name": "Scheduling",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 566
+    },
+    {
+      "name": "business development",
+      "display_name": "Business Development",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 558
+    },
+    {
+      "name": "general ledger",
+      "display_name": "General Ledger",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 542
+    },
+    {
+      "name": "attention to detail",
+      "display_name": "Attention To Detail",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 534
+    },
+    {
+      "name": "financial reporting",
+      "display_name": "Financial Reporting",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 532
+    },
+    {
+      "name": "safety",
+      "display_name": "Safety",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 532
+    },
+    {
+      "name": "big data",
+      "display_name": "Big Data",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 527
+    },
+    {
+      "name": "technical support",
+      "display_name": "Technical Support",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 526
+    },
+    {
+      "name": "networking",
+      "display_name": "Networking",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 524
+    },
+    {
+      "name": "quality assurance",
+      "display_name": "Quality Assurance",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 520
+    },
+    {
+      "name": "windows",
+      "display_name": "Windows",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 514
+    },
+    {
+      "name": "finance",
+      "display_name": "Finance",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 510
+    },
+    {
+      "name": "billing",
+      "display_name": "Billing",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 510
+    },
+    {
+      "name": "maintenance",
+      "display_name": "Maintenance",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 504
+    },
+    {
+      "name": "database",
+      "display_name": "Database",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 504
+    },
+    {
+      "name": "personnel",
+      "display_name": "Personnel",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 504
+    },
+    {
+      "name": "accounts payable",
+      "display_name": "Accounts Payable",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 502
+    },
+    {
+      "name": "linear regression",
+      "display_name": "Linear Regression",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 476
+    },
+    {
+      "name": "matlab",
+      "display_name": "Matlab",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 476
+    },
+    {
+      "name": "data analyst",
+      "display_name": "Data Analyst",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 476
+    },
+    {
+      "name": "solidworks",
+      "display_name": "Solidworks",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 470
+    },
+    {
+      "name": "payroll",
+      "display_name": "Payroll",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 458
+    },
+    {
+      "name": "process improvement",
+      "display_name": "Process Improvement",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 450
+    },
+    {
+      "name": "progress",
+      "display_name": "Progress",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 448
+    },
+    {
+      "name": "budgets",
+      "display_name": "Budgets",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 448
+    },
+    {
+      "name": "merchandising",
+      "display_name": "Merchandising",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 433
+    },
+    {
+      "name": "supervision",
+      "display_name": "Supervision",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 428
+    },
+    {
+      "name": "closing",
+      "display_name": "Closing",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 422
+    },
+    {
+      "name": "insurance",
+      "display_name": "Insurance",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 420
+    },
+    {
+      "name": "matplotlib",
+      "display_name": "Matplotlib",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 420
+    },
+    {
+      "name": "hardware",
+      "display_name": "Hardware",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 420
+    },
+    {
+      "name": "forecasting",
+      "display_name": "Forecasting",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 414
+    },
+    {
+      "name": "automation",
+      "display_name": "Automation",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 408
+    },
+    {
+      "name": "ms project",
+      "display_name": "Ms Project",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 404
+    },
+    {
+      "name": "negotiation",
+      "display_name": "Negotiation",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 402
+    },
+    {
+      "name": "microsoft word",
+      "display_name": "Microsoft Word",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 402
+    },
+    {
+      "name": "fixed assets",
+      "display_name": "Fixed Assets",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 394
+    },
+    {
+      "name": "forms",
+      "display_name": "Forms",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 394
+    },
+    {
+      "name": "cisco",
+      "display_name": "Cisco",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 392
+    },
+    {
+      "name": "pyspark",
+      "display_name": "Pyspark",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 392
+    },
+    {
+      "name": "credit",
+      "display_name": "Credit",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 392
+    },
+    {
+      "name": "managing",
+      "display_name": "Managing",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 392
+    },
+    {
+      "name": "inspection",
+      "display_name": "Inspection",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 392
+    },
+    {
+      "name": "keras",
+      "display_name": "Keras",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 392
+    },
+    {
+      "name": "functional",
+      "display_name": "Functional",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 392
+    },
+    {
+      "name": "mechanical engineering",
+      "display_name": "Mechanical Engineering",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 391
+    },
+    {
+      "name": "mentoring",
+      "display_name": "Mentoring",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 382
+    },
+    {
+      "name": "logistics",
+      "display_name": "Logistics",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 371
+    },
+    {
+      "name": "devops",
+      "display_name": "Devops",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 369
+    },
+    {
+      "name": "predictive modeling",
+      "display_name": "Predictive Modeling",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 368
+    },
+    {
+      "name": "business analytics",
+      "display_name": "Business Analytics",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 368
+    },
+    {
+      "name": "ios",
+      "display_name": "Ios",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 367
+    },
+    {
+      "name": "delivery",
+      "display_name": "Delivery",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 364
+    },
+    {
+      "name": "financial reports",
+      "display_name": "Financial Reports",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 364
+    },
+    {
+      "name": "proposals",
+      "display_name": "Proposals",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 364
+    },
+    {
+      "name": "balance sheet",
+      "display_name": "Balance Sheet",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 364
+    },
+    {
+      "name": "civil engineering",
+      "display_name": "Civil Engineering",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 363
+    },
+    {
+      "name": "internet",
+      "display_name": "Internet",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 363
+    },
+    {
+      "name": "accounts receivable",
+      "display_name": "Accounts Receivable",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 356
+    },
+    {
+      "name": "inventory management",
+      "display_name": "Inventory Management",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 354
+    },
+    {
+      "name": "oracle",
+      "display_name": "Oracle",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 352
+    },
+    {
+      "name": "strategic planning",
+      "display_name": "Strategic Planning",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 348
+    },
+    {
+      "name": "business intelligence",
+      "display_name": "Business Intelligence",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 348
+    },
+    {
+      "name": "customer relationship management",
+      "display_name": "Customer Relationship Management",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 344
+    },
+    {
+      "name": "data modeling",
+      "display_name": "Data Modeling",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 344
+    },
+    {
+      "name": "bank reconciliations",
+      "display_name": "Bank Reconciliations",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 340
+    },
+    {
+      "name": "tax",
+      "display_name": "Tax",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 338
+    },
+    {
+      "name": "internal audit",
+      "display_name": "Internal Audit",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 337
+    },
+    {
+      "name": "etl tools",
+      "display_name": "Etl Tools",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "aws cloud",
+      "display_name": "Aws Cloud",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "ios application development",
+      "display_name": "Ios Application Development",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "meetings",
+      "display_name": "Meetings",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "auto cad 2d 3d",
+      "display_name": "Auto Cad 2D 3D",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "civil 3d",
+      "display_name": "Civil 3D",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "civil construction",
+      "display_name": "Civil Construction",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "etabs",
+      "display_name": "Etabs",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "communication and negotiation skills",
+      "display_name": "Communication And Negotiation Skills",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 336
+    },
+    {
+      "name": "brand promotion",
+      "display_name": "Brand Promotion",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "campaign management",
+      "display_name": "Campaign Management",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "field supervision",
+      "display_name": "Field Supervision",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "promotional activities",
+      "display_name": "Promotional Activities",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "trade marketing",
+      "display_name": "Trade Marketing",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "fast typing skill",
+      "display_name": "Fast Typing Skill",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "r or java",
+      "display_name": "R Or Java",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "scikit-learn.",
+      "display_name": "Scikit-Learn.",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "maintenance and troubleshooting",
+      "display_name": "Maintenance And Troubleshooting",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "health safety and environment",
+      "display_name": "Health Safety And Environment",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "safety and security management",
+      "display_name": "Safety And Security Management",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "database administrator dba",
+      "display_name": "Database Administrator Dba",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "elasticsearch",
+      "display_name": "Elasticsearch",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "mysql database",
+      "display_name": "Mysql Database",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "nosql database",
+      "display_name": "Nosql Database",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "operation maintenance of server",
+      "display_name": "Operation Maintenance Of Server",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "gpon",
+      "display_name": "Gpon",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "hardware networking",
+      "display_name": "Hardware Networking",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "iig",
+      "display_name": "Iig",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "isp",
+      "display_name": "Isp",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "it enabled services",
+      "display_name": "It Enabled Services",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "olt and onu",
+      "display_name": "Olt And Onu",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "vat and tax",
+      "display_name": "Vat And Tax",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "internal audit and compliance",
+      "display_name": "Internal Audit And Compliance",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "computer skill",
+      "display_name": "Computer Skill",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "good communication skills",
+      "display_name": "Good Communication Skills",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "audit and inspection",
+      "display_name": "Audit And Inspection",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "hrm report",
+      "display_name": "Hrm Report",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "ngo",
+      "display_name": "Ngo",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "corporate marketing",
+      "display_name": "Corporate Marketing",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "facebook ads manager",
+      "display_name": "Facebook Ads Manager",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "facebook campaign",
+      "display_name": "Facebook Campaign",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "facebook marketing",
+      "display_name": "Facebook Marketing",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "google ads",
+      "display_name": "Google Ads",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "google analytics",
+      "display_name": "Google Analytics",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "market researc",
+      "display_name": "Market Researc",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "search engine optimization seo",
+      "display_name": "Search Engine Optimization Seo",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 335
+    },
+    {
+      "name": "ios app developer",
+      "display_name": "Ios App Developer",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "ios development",
+      "display_name": "Ios Development",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "mobile apps developer ios",
+      "display_name": "Mobile Apps Developer Ios",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "native ios",
+      "display_name": "Native Ios",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "swift ios",
+      "display_name": "Swift Ios",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "swift ui",
+      "display_name": "Swift Ui",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "ansible",
+      "display_name": "Ansible",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "cloud platform",
+      "display_name": "Cloud Platform",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "dockers and kubernetes",
+      "display_name": "Dockers And Kubernetes",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "terraform",
+      "display_name": "Terraform",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "effective communication skills",
+      "display_name": "Effective Communication Skills",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "rest api design",
+      "display_name": "Rest Api Design",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "soft skills",
+      "display_name": "Soft Skills",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 334
+    },
+    {
+      "name": "account management",
+      "display_name": "Account Management",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 330
+    },
+    {
+      "name": "data entry",
+      "display_name": "Data Entry",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 330
+    },
+    {
+      "name": "team management",
+      "display_name": "Team Management",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 330
+    },
+    {
+      "name": "designing",
+      "display_name": "Designing",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 308
+    },
+    {
+      "name": "logistic regression",
+      "display_name": "Logistic Regression",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 308
+    },
+    {
+      "name": "network",
+      "display_name": "Network",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 308
+    },
+    {
+      "name": "purchasing",
+      "display_name": "Purchasing",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 308
+    },
+    {
+      "name": "market",
+      "display_name": "Market",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 308
+    },
+    {
+      "name": "auditing",
+      "display_name": "Auditing",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 304
+    },
+    {
+      "name": "coaching",
+      "display_name": "Coaching",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 300
+    },
+    {
+      "name": "consulting",
+      "display_name": "Consulting",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 290
+    },
+    {
+      "name": "presentation skills",
+      "display_name": "Presentation Skills",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 288
+    },
+    {
+      "name": "quality control",
+      "display_name": "Quality Control",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 284
+    },
+    {
+      "name": "phone",
+      "display_name": "Phone",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 280
+    },
+    {
+      "name": "engineer",
+      "display_name": "Engineer",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 280
+    },
+    {
+      "name": "teaching",
+      "display_name": "Teaching",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 280
+    },
+    {
+      "name": "validation",
+      "display_name": "Validation",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 280
+    },
+    {
+      "name": "image processing",
+      "display_name": "Image Processing",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 280
+    },
+    {
+      "name": "procurement",
+      "display_name": "Procurement",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 274
+    },
+    {
+      "name": "programming",
+      "display_name": "Programming",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 262
+    },
+    {
+      "name": "filing",
+      "display_name": "Filing",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 256
+    },
+    {
+      "name": "strategic thinking",
+      "display_name": "Strategic Thinking",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 254
+    },
+    {
+      "name": "software engineering",
+      "display_name": "Software Engineering",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 254
+    },
+    {
+      "name": "repairs",
+      "display_name": "Repairs",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 252
+    },
+    {
+      "name": "machinery",
+      "display_name": "Machinery",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 252
+    },
+    {
+      "name": "audit",
+      "display_name": "Audit",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 252
+    },
+    {
+      "name": "clustering",
+      "display_name": "Clustering",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 252
+    },
+    {
+      "name": "data management",
+      "display_name": "Data Management",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 244
+    },
+    {
+      "name": "customer satisfaction",
+      "display_name": "Customer Satisfaction",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 244
+    },
+    {
+      "name": "team collaboration",
+      "display_name": "Team Collaboration",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 242
+    },
+    {
+      "name": "team leadership",
+      "display_name": "Team Leadership",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 242
+    },
+    {
+      "name": "risk management",
+      "display_name": "Risk Management",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 240
+    },
+    {
+      "name": "self-motivation",
+      "display_name": "Self-Motivation",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 238
+    },
+    {
+      "name": "sharepoint",
+      "display_name": "Sharepoint",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 236
+    },
+    {
+      "name": "employee relations",
+      "display_name": "Employee Relations",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 234
+    },
+    {
+      "name": "detail-oriented",
+      "display_name": "Detail-Oriented",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 232
+    },
+    {
+      "name": "jira",
+      "display_name": "Jira",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 232
+    },
+    {
+      "name": "statistical modeling",
+      "display_name": "Statistical Modeling",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 228
+    },
+    {
+      "name": "presentations",
+      "display_name": "Presentations",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 228
+    },
+    {
+      "name": "microsoft access",
+      "display_name": "Microsoft Access",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 228
+    },
+    {
+      "name": "account reconciliations",
+      "display_name": "Account Reconciliations",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 228
+    },
+    {
+      "name": "six sigma",
+      "display_name": "Six Sigma",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 226
+    },
+    {
+      "name": "api",
+      "display_name": "Api",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 226
+    },
+    {
+      "name": "data cleaning",
+      "display_name": "Data Cleaning",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 226
+    },
+    {
+      "name": "change management",
+      "display_name": "Change Management",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "email",
+      "display_name": "Email",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "ledger",
+      "display_name": "Ledger",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "year-end",
+      "display_name": "Year-End",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "software developer",
+      "display_name": "Software Developer",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "shipping",
+      "display_name": "Shipping",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "peachtree",
+      "display_name": "Peachtree",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "drafting",
+      "display_name": "Drafting",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "com",
+      "display_name": "Com",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "video",
+      "display_name": "Video",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "lean manufacturing",
+      "display_name": "Lean Manufacturing",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "senior management",
+      "display_name": "Senior Management",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "telephone",
+      "display_name": "Telephone",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "basic",
+      "display_name": "Basic",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "funds",
+      "display_name": "Funds",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "optimization",
+      "display_name": "Optimization",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "accountant",
+      "display_name": "Accountant",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 224
+    },
+    {
+      "name": "financial management",
+      "display_name": "Financial Management",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 218
+    },
+    {
+      "name": "market analysis",
+      "display_name": "Market Analysis",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 218
+    },
+    {
+      "name": "product development",
+      "display_name": "Product Development",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 210
+    },
+    {
+      "name": "administrative support",
+      "display_name": "Administrative Support",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 206
+    },
+    {
+      "name": "advertising",
+      "display_name": "Advertising",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 204
+    },
+    {
+      "name": "team building",
+      "display_name": "Team Building",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 204
+    },
+    {
+      "name": "inventory control",
+      "display_name": "Inventory Control",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 202
+    },
+    {
+      "name": "operations management",
+      "display_name": "Operations Management",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 202
+    },
+    {
+      "name": "program management",
+      "display_name": "Program Management",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 200
+    },
+    {
+      "name": "relationship management",
+      "display_name": "Relationship Management",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 200
+    },
+    {
+      "name": "account reconciliation",
+      "display_name": "Account Reconciliation",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 200
+    },
+    {
+      "name": "xml",
+      "display_name": "Xml",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 200
+    },
+    {
+      "name": "real estate",
+      "display_name": "Real Estate",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 200
+    },
+    {
+      "name": "data collection",
+      "display_name": "Data Collection",
+      "category": "sales",
+      "aliases": [],
+      "dataset_b_count": 200
+    },
+    {
+      "name": "creativity",
+      "display_name": "Creativity",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "microsoft powerpoint",
+      "display_name": "Microsoft Powerpoint",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "tax returns",
+      "display_name": "Tax Returns",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "editing",
+      "display_name": "Editing",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "ca",
+      "display_name": "Ca",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "time series analysis",
+      "display_name": "Time Series Analysis",
+      "category": "finance",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "spreadsheets",
+      "display_name": "Spreadsheets",
+      "category": "hr",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "networks",
+      "display_name": "Networks",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "strategy",
+      "display_name": "Strategy",
+      "category": "business-development",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "installation",
+      "display_name": "Installation",
+      "category": "information-technology",
+      "aliases": [],
+      "dataset_b_count": 198
+    },
+    {
+      "name": "requirement gathering",
+      "display_name": "Requirement Gathering",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 196
+    },
+    {
+      "name": "general ledger accounting",
+      "display_name": "General Ledger Accounting",
+      "category": "general",
+      "aliases": [],
+      "dataset_b_count": 196
+    }
+  ]
+}

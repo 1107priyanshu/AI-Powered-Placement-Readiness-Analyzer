@@ -1,0 +1,38 @@
+.env
+.env.local
+frontend/.env.local
+backend/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+frontend/node_modules/
+frontend/.next/
+tools/node_modules/
+storage/pgdata/
+storage/uploads/**
+!storage/uploads/.gitkeep
+.DS_Store
+*.log
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node and Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Local database and uploaded files
+storage/pgdata/
+storage/uploads/
+
+# Large datasets - keep locally
+datasets/*.csv

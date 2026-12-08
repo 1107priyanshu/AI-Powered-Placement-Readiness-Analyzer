@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Outfit", "Segoe UI Variable Display", "Inter", system-ui, sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --background: 222 47% 6%;
+  --foreground: 214 32% 94%;
+  --card: 220 42% 10%;
+  --primary: 217 91% 62%;
+  --muted: 219 32% 16%;
+  --muted-foreground: 215 22% 72%;
+  --accent: 262 80% 68%;
+  --teal: 168 76% 52%;
+  --border: 218 32% 22%;
+  --radius: 0.9rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(61, 139, 253, 0.18), transparent 55%),
+    radial-gradient(900px 420px at 90% 0%, rgba(139, 92, 246, 0.16), transparent 50%),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-body), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(61, 139, 253, 0.35);
+}
+
+.glass {
+  background: rgba(12, 22, 42, 0.78);
+  border: 1px solid rgba(125, 168, 255, 0.22);
+  box-shadow: 0 0 0 1px rgba(45, 212, 191, 0.05), 0 18px 50px rgba(5, 10, 24, 0.35);
+}

@@ -1,0 +1,8 @@
+{
+  "name": "placement-dev-postgres",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "embedded-postgres": "^18.1.0-beta.11"
+  }
+}

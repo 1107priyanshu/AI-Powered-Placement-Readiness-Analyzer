@@ -1,0 +1,106 @@
+{
+  "model_version": "ats-rf-v1.0.0",
+  "trained_at": "2026-12-06T11:56:57.917370+00:00",
+  "dataset": "resume-ats-score-v1-en (Dataset A pooled train+validation, grouped by resume_group)",
+  "semantic_encoder": "TF-IDF cosine (sentence-transformers offline fallback)",
+  "rows_after_cleaning": 6247,
+  "split_sizes": {
+    "train": 4408,
+    "validation": 924,
+    "test": 915
+  },
+  "unique_resume_groups": {
+    "train": 474,
+    "validation": 101,
+    "test": 103
+  },
+  "feature_columns": [
+    "skill_match_percent",
+    "required_skill_coverage",
+    "semantic_similarity",
+    "project_relevance",
+    "structure_score",
+    "education_alignment",
+    "experience_alignment",
+    "token_jaccard",
+    "length_ratio"
+  ],
+  "random_forest": {
+    "validation": {
+      "mae": 19.9565,
+      "rmse": 23.3139,
+      "r2": 0.1216,
+      "pearson_r": 0.3519
+    },
+    "test": {
+      "mae": 20.9956,
+      "rmse": 24.2712,
+      "r2": 0.051,
+      "pearson_r": 0.2551
+    }
+  },
+  "linear_regression": {
+    "validation": {
+      "mae": 20.636,
+      "rmse": 23.8451,
+      "r2": 0.0811,
+      "pearson_r": 0.2852
+    },
+    "test": {
+      "mae": 21.7321,
+      "rmse": 24.5787,
+      "r2": 0.0268,
+      "pearson_r": 0.1866
+    }
+  },
+  "unseen_job_test_subset": {
+    "train_rows": 4655,
+    "test_rows": 806,
+    "unique_test_jobs": 48,
+    "random_forest": {
+      "mae": 21.6869,
+      "rmse": 24.8461,
+      "r2": 0.0541,
+      "pearson_r": 0.2705
+    },
+    "linear_regression": {
+      "mae": 22.123,
+      "rmse": 24.6626,
+      "r2": 0.068,
+      "pearson_r": 0.299
+    }
+  },
+  "cluster_error_breakdown": {
+    "Good Fit": {
+      "count": 223,
+      "mae": 33.5251,
+      "mean_true": 84.77,
+      "mean_pred": 51.24
+    },
+    "No Fit": {
+      "count": 472,
+      "mae": 20.9399,
+      "mean_true": 25.03,
+      "mean_pred": 45.94
+    },
+    "Potential Fit": {
+      "count": 220,
+      "mae": 8.415,
+      "mean_true": 55.02,
+      "mean_pred": 49.48
+    }
+  },
+  "tfidf_similarity_pearson_with_target": 0.1324,
+  "production_method": "transparent_baseline",
+  "selection_reason": "RandomForestRegressor did not reliably outperform LinearRegression or generalize cleanly on resume-grouped split (RF MAE=20.9956, R2=0.051 vs LR MAE=21.7321, R2=0.0268). Using documented weighted baseline.",
+  "transparent_weights": {
+    "skill_match_percent": 0.3,
+    "required_skill_coverage": 0.15,
+    "semantic_similarity": 0.25,
+    "project_relevance": 0.12,
+    "structure_score": 0.08,
+    "education_alignment": 0.05,
+    "experience_alignment": 0.05
+  },
+  "disclaimer": "Dataset A ats_score values are algorithmically generated semantic similarity scores, not employer-validated ATS decisions. Application scores are compatibility estimates only."
+}
